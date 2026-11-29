@@ -1,14 +1,11 @@
 {
-  "versionCode": 3,
+  "versionCode": 4,
   "versionName": "1.0.18",
-  "apkUrl": "https://github.com/deptpendidikanputraar2-code/mmqa-ar2-rilis/releases/download/v1.0.18/MMQA-AR2.4.apk",
-  "sha256": "",
+  "apkUrl": "https://github.com/deptpendidikanputraar2-code/mmqa-ar2-rilis/releases/download/v1.0.18/MMQA-AR2.5.apk",
   "forceUpdate": false,
-  "releaseDate": "2026-11-29",
   "changelog": [
-    "Rekap nama santri bermasalah kehadiran di Dashboard (ekspor WA & PDF)",
-    "Filter Putra / Putri di seluruh data aplikasi",
-    "Fitur Ubah / Tambah isi santri di setiap Firqoh oleh Admin",
-    "Impor santri baru massal dari Excel (.xlsx/.csv), Google Sheet, dan PDF"
+    "Pembaruan nama & kop resmi MMQA Al-Rifai",
+    "Cetak PDF rapi tanpa baris kosong",
+    "5 tema modern, ubah logo APK/kop/background & animasi loading baru"
   ]
 }
