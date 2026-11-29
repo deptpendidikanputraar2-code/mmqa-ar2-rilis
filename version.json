@@ -1,0 +1,13 @@
+{
+  "versionCode": 2,
+  "versionName": "1.0.16",
+  "apkUrl": "https://github.com/deptpendidikanputraar2-code/mmqa-ar2-rilis/releases/download/v1.0.16/MMQA-AR2.2.apk",
+  "sha256": "",
+  "forceUpdate": false,
+  "releaseDate": "2026-11-29",
+  "changelog": [
+    "Pembaruan pembacaan NFC MIFARE Classic 1k",
+    "Penambahan nama Mu'allim pada PDF Data Santri",
+    "Dukungan pembaruan APK otomatis"
+  ]
+}
